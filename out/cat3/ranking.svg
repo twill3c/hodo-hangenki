@@ -84,13 +84,13 @@
 <polyline points='376.78,545.12 376.78,302.80 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
 <polyline points='438.60,545.12 438.60,302.80 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
 <rect x='191.33' y='308.74' width='45.17' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='191.33' y='332.50' width='45.17' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='191.33' y='356.25' width='39.84' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='191.33' y='332.50' width='39.84' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='191.33' y='356.25' width='16.38' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
 <rect x='191.33' y='380.01' width='16.38' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
 <rect x='191.33' y='403.77' width='16.38' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='191.33' y='427.52' width='16.38' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='191.33' y='451.28' width='4.16' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='191.33' y='475.04' width='0.70' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='191.33' y='427.52' width='4.16' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='191.33' y='451.28' width='0.70' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='191.33' y='475.04' width='0.62' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
 <rect x='191.33' y='498.79' width='0.62' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
 <rect x='191.33' y='522.55' width='0.62' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
 </g>
@@ -130,15 +130,15 @@
 <text x='173.48' y='102.53' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='126.00px' lengthAdjust='spacingAndGlyphs'>ノーベル化学賞に東京理科大学名誉教授</text>
 <text x='173.48' y='78.78' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='168.00px' lengthAdjust='spacingAndGlyphs'>ノーベル生理学・医学賞に「光遺伝学」の基礎築いた</text>
 <text x='173.48' y='55.02' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='123.28px' lengthAdjust='spacingAndGlyphs'>2026年ノーベル賞 12日は経済学賞発表</text>
-<text x='173.48' y='533.27' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='106.56px' lengthAdjust='spacingAndGlyphs'>NTTドコモで通信障害 原因調査中</text>
-<text x='173.48' y='509.51' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='115.53px' lengthAdjust='spacingAndGlyphs'>【動画】Pickup NEWS（10月12日）</text>
-<text x='173.48' y='485.76' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='151.27px' lengthAdjust='spacingAndGlyphs'>火星衛星探査機「MMX」公開 秋にも打ち上げへ</text>
-<text x='173.48' y='462.00' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='148.53px' lengthAdjust='spacingAndGlyphs'>GMO FX取引のサーバーに不正アクセス 口座で</text>
-<text x='173.48' y='438.25' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>ニチレイ サイバー攻撃で従業員の氏名など漏えいの</text>
-<text x='173.48' y='414.49' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='153.61px' lengthAdjust='spacingAndGlyphs'>「週刊少年ジャンプ」直近の発行部数 100万部を</text>
-<text x='173.48' y='390.73' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>戦争体験つづった「ガラスのうさぎ」作者 高木敏子</text>
-<text x='173.48' y='366.98' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='157.88px' lengthAdjust='spacingAndGlyphs'>【随時更新】不正アクセス 情報漏えい 公表した企</text>
-<text x='173.48' y='343.22' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>小林製薬 委託先で削除されなかった顧客情報が漏え</text>
+<text x='173.48' y='533.27' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>出光興産のカーシェアに不正アクセス 氏名など個人</text>
+<text x='173.48' y='509.51' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='106.56px' lengthAdjust='spacingAndGlyphs'>NTTドコモで通信障害 原因調査中</text>
+<text x='173.48' y='485.76' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='115.53px' lengthAdjust='spacingAndGlyphs'>【動画】Pickup NEWS（10月12日）</text>
+<text x='173.48' y='462.00' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='151.27px' lengthAdjust='spacingAndGlyphs'>火星衛星探査機「MMX」公開 秋にも打ち上げへ</text>
+<text x='173.48' y='438.25' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='148.53px' lengthAdjust='spacingAndGlyphs'>GMO FX取引のサーバーに不正アクセス 口座で</text>
+<text x='173.48' y='414.49' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>ニチレイ サイバー攻撃で従業員の氏名など漏えいの</text>
+<text x='173.48' y='390.73' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='153.61px' lengthAdjust='spacingAndGlyphs'>「週刊少年ジャンプ」直近の発行部数 100万部を</text>
+<text x='173.48' y='366.98' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>戦争体験つづった「ガラスのうさぎ」作者 高木敏子</text>
+<text x='173.48' y='343.22' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='157.88px' lengthAdjust='spacingAndGlyphs'>【随時更新】不正アクセス 情報漏えい 公表した企</text>
 <text x='173.48' y='319.47' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='168.00px' lengthAdjust='spacingAndGlyphs'>情報通信ネットワーク・登記簿図書館　顧客情報漏え</text>
 <text x='320.47' y='568.24' text-anchor='middle' style='font-size: 11.00px; font-family: "Liberation Sans";' textLength='73.31px' lengthAdjust='spacingAndGlyphs'>滞在時間(時間)</text>
 <text x='178.41' y='13.74' style='font-size: 12.00px; font-weight: bold; font-family: "Liberation Sans";' textLength='186.66px' lengthAdjust='spacingAndGlyphs'>科学・文化 — 滞在時間ランキング</text>
