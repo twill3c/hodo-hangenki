@@ -29,119 +29,119 @@
 <rect x='0.00' y='0.00' width='468.00' height='576.00' style='stroke-width: 1.07; stroke: none; fill: #FFFFFF;' />
 </g>
 <defs>
-  <clipPath id='cpMTczLjM1fDQ2Mi41MnwzOC4zNnwyODAuNjc='>
-    <rect x='173.35' y='38.36' width='289.17' height='242.31' />
+  <clipPath id='cpMTczLjYzfDQ2Mi41MnwzOS4yMnwyODAuNTE='>
+    <rect x='173.63' y='39.22' width='288.89' height='241.29' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTczLjM1fDQ2Mi41MnwzOC4zNnwyODAuNjc=)'>
-<polyline points='173.35,266.42 462.52,266.42 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,242.66 462.52,242.66 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,218.91 462.52,218.91 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,195.15 462.52,195.15 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,171.39 462.52,171.39 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,147.64 462.52,147.64 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,123.88 462.52,123.88 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,100.13 462.52,100.13 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,76.37 462.52,76.37 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,52.61 462.52,52.61 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='186.49,280.67 186.49,38.36 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='249.41,280.67 249.41,38.36 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='312.33,280.67 312.33,38.36 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='375.26,280.67 375.26,38.36 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='438.18,280.67 438.18,38.36 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<rect x='186.49' y='44.30' width='262.88' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='68.05' width='137.28' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='91.81' width='124.54' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='115.57' width='122.49' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='139.32' width='122.27' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='163.08' width='118.42' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='186.84' width='116.39' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='210.59' width='115.34' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='234.35' width='115.25' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='258.10' width='115.00' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<g clip-path='url(#cpMTczLjYzfDQ2Mi41MnwzOS4yMnwyODAuNTE=)'>
+<polyline points='173.63,266.32 462.52,266.32 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,242.66 462.52,242.66 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,219.00 462.52,219.00 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,195.35 462.52,195.35 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,171.69 462.52,171.69 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,148.04 462.52,148.04 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,124.38 462.52,124.38 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,100.72 462.52,100.72 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,77.07 462.52,77.07 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,53.41 462.52,53.41 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='186.76,280.51 186.76,39.22 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='249.62,280.51 249.62,39.22 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='312.48,280.51 312.48,39.22 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='375.34,280.51 375.34,39.22 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='438.20,280.51 438.20,39.22 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<rect x='186.76' y='45.13' width='262.63' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='68.79' width='137.15' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='92.44' width='124.42' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='116.10' width='122.37' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='139.76' width='122.15' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='163.41' width='118.30' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='187.07' width='116.28' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='210.72' width='115.23' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='234.38' width='115.14' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='258.04' width='114.89' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
 </g>
 <g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw1NzYuMDA=)'>
 </g>
 <defs>
-  <clipPath id='cpMTczLjM1fDQ2Mi41MnwzMDIuODB8NTQ1LjEy'>
-    <rect x='173.35' y='302.80' width='289.17' height='242.31' />
+  <clipPath id='cpMTczLjYzfDQ2Mi41MnwzMDMuMDB8NTQ0LjI5'>
+    <rect x='173.63' y='303.00' width='288.89' height='241.29' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTczLjM1fDQ2Mi41MnwzMDIuODB8NTQ1LjEy)'>
-<polyline points='173.35,530.86 462.52,530.86 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,507.11 462.52,507.11 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,483.35 462.52,483.35 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,459.59 462.52,459.59 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,435.84 462.52,435.84 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,412.08 462.52,412.08 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,388.33 462.52,388.33 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,364.57 462.52,364.57 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,340.81 462.52,340.81 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='173.35,317.06 462.52,317.06 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='186.49,545.12 186.49,302.80 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='249.41,545.12 249.41,302.80 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='312.33,545.12 312.33,302.80 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='375.26,545.12 375.26,302.80 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='438.18,545.12 438.18,302.80 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
-<rect x='186.49' y='308.74' width='0.71' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='332.50' width='0.71' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='356.25' width='0.71' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='380.01' width='0.71' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='403.77' width='0.71' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='427.52' width='0.71' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='451.28' width='0.71' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='475.04' width='0.71' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='498.79' width='0.63' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
-<rect x='186.49' y='522.55' width='0.63' height='16.63' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<g clip-path='url(#cpMTczLjYzfDQ2Mi41MnwzMDMuMDB8NTQ0LjI5)'>
+<polyline points='173.63,530.10 462.52,530.10 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,506.44 462.52,506.44 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,482.79 462.52,482.79 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,459.13 462.52,459.13 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,435.48 462.52,435.48 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,411.82 462.52,411.82 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,388.16 462.52,388.16 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,364.51 462.52,364.51 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,340.85 462.52,340.85 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='173.63,317.19 462.52,317.19 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='186.76,544.29 186.76,303.00 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='249.62,544.29 249.62,303.00 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='312.48,544.29 312.48,303.00 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='375.34,544.29 375.34,303.00 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='438.20,544.29 438.20,303.00 ' style='stroke-width: 1.07; stroke: #EBEBEB; stroke-linecap: butt;' />
+<rect x='186.76' y='308.92' width='0.71' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='332.57' width='0.71' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='356.23' width='0.71' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='379.88' width='0.71' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='403.54' width='0.71' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='427.20' width='0.71' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='450.85' width='0.71' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='474.51' width='0.71' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='498.17' width='0.63' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
+<rect x='186.76' y='521.82' width='0.63' height='16.56' style='stroke-width: 1.07; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #2563EB;' />
 </g>
 <g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw1NzYuMDA=)'>
 </g>
 <defs>
-  <clipPath id='cpMTczLjM1fDQ2Mi41MnwyODYuMTV8MzAyLjgw'>
-    <rect x='173.35' y='286.15' width='289.17' height='16.65' />
+  <clipPath id='cpMTczLjYzfDQ2Mi41MnwyODUuOTl8MzAzLjAw'>
+    <rect x='173.63' y='285.99' width='288.89' height='17.01' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTczLjM1fDQ2Mi41MnwyODYuMTV8MzAyLjgw)'>
-<text x='317.93' y='297.50' text-anchor='middle' style='font-size: 8.80px;fill: #1A1A1A; font-family: "Liberation Sans";' textLength='56.20px' lengthAdjust='spacingAndGlyphs'>すぐ消えた 10</text>
+<g clip-path='url(#cpMTczLjYzfDQ2Mi41MnwyODUuOTl8MzAzLjAw)'>
+<text x='318.08' y='297.70' text-anchor='middle' style='font-size: 8.80px;fill: #1A1A1A; font-family: "DejaVu Sans";' textLength='57.97px' lengthAdjust='spacingAndGlyphs'>すぐ消えた 10</text>
 </g>
 <g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw1NzYuMDA=)'>
 </g>
 <defs>
-  <clipPath id='cpMTczLjM1fDQ2Mi41MnwyMS43MXwzOC4zNg=='>
-    <rect x='173.35' y='21.71' width='289.17' height='16.65' />
+  <clipPath id='cpMTczLjYzfDQ2Mi41MnwyMi4yMXwzOS4yMg=='>
+    <rect x='173.63' y='22.21' width='288.89' height='17.01' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTczLjM1fDQ2Mi41MnwyMS43MXwzOC4zNg==)'>
-<text x='317.93' y='33.06' text-anchor='middle' style='font-size: 8.80px;fill: #1A1A1A; font-family: "Liberation Sans";' textLength='56.20px' lengthAdjust='spacingAndGlyphs'>長く残った 10</text>
+<g clip-path='url(#cpMTczLjYzfDQ2Mi41MnwyMi4yMXwzOS4yMg==)'>
+<text x='318.08' y='33.92' text-anchor='middle' style='font-size: 8.80px;fill: #1A1A1A; font-family: "DejaVu Sans";' textLength='57.97px' lengthAdjust='spacingAndGlyphs'>長く残った 10</text>
 </g>
 <g clip-path='url(#cpMC4wMHw0NjguMDB8MC4wMHw1NzYuMDA=)'>
-<text x='186.49' y='556.10' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='4.89px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='249.41' y='556.10' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>100</text>
-<text x='312.33' y='556.10' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>200</text>
-<text x='375.26' y='556.10' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>300</text>
-<text x='438.18' y='556.10' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='14.67px' lengthAdjust='spacingAndGlyphs'>400</text>
-<text x='168.42' y='268.83' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='150.50px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（10月15</text>
-<text x='168.42' y='245.07' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='153.61px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（10月3日</text>
-<text x='168.42' y='221.31' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='154.00px' lengthAdjust='spacingAndGlyphs'>ノーベル平和賞にナビ・ピレイ氏 ICCの裁判官な</text>
-<text x='168.42' y='197.56' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='126.00px' lengthAdjust='spacingAndGlyphs'>ノーベル化学賞に東京理科大学名誉教授</text>
-<text x='168.42' y='173.80' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>ネパール・中国の国境地帯で土石流 ネパール側の死</text>
-<text x='168.42' y='150.05' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>超党派議員が来週訪中 中国外務省「正しい軌道への</text>
-<text x='168.42' y='126.29' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='156.72px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（9月2日の</text>
-<text x='168.42' y='102.53' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='149.98px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（11月22</text>
-<text x='168.42' y='78.78' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='156.72px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（9月1日の</text>
-<text x='168.42' y='55.02' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='123.28px' lengthAdjust='spacingAndGlyphs'>2026年ノーベル賞 12日は経済学賞発表</text>
-<text x='168.42' y='533.27' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='111.64px' lengthAdjust='spacingAndGlyphs'>【動画】Pickup NEWS（12月8日）</text>
-<text x='168.42' y='509.51' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='157.88px' lengthAdjust='spacingAndGlyphs'>高市首相 拉致問題解決する決意 キム総書記との対</text>
-<text x='168.42' y='485.76' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='158.66px' lengthAdjust='spacingAndGlyphs'>米国務省“出産ツーリズム”防止専門チーム立ち上げ</text>
-<text x='168.42' y='462.00' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='142.33px' lengthAdjust='spacingAndGlyphs'>コロンビア地震 死者265人に 72時間を前に救</text>
-<text x='168.42' y='438.25' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='162.94px' lengthAdjust='spacingAndGlyphs'>ドイツ 情報機関の権限を大幅に強化する法案を閣議</text>
-<text x='168.42' y='414.49' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='147.77px' lengthAdjust='spacingAndGlyphs'>IEA 石油供給量見通しを下方修正 ホルムズ海峡</text>
-<text x='168.42' y='390.73' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='146.61px' lengthAdjust='spacingAndGlyphs'>中国 国家プロジェクト開発 新型旅客機「C919</text>
-<text x='168.42' y='366.98' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='151.66px' lengthAdjust='spacingAndGlyphs'>欧州で27年ぶり スペインなど皆既日食 フランス</text>
-<text x='168.42' y='343.22' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='152.81px' lengthAdjust='spacingAndGlyphs'>米 トランプ大統領 優位な立場を改めて主張も 先</text>
-<text x='168.42' y='319.47' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "Liberation Sans";' textLength='146.59px' lengthAdjust='spacingAndGlyphs'>米物価上昇率3.4％ 伸び率縮小 利上げ観測やや</text>
-<text x='317.93' y='568.24' text-anchor='middle' style='font-size: 11.00px; font-family: "Liberation Sans";' textLength='73.31px' lengthAdjust='spacingAndGlyphs'>滞在時間(時間)</text>
-<text x='173.35' y='13.74' style='font-size: 12.00px; font-weight: bold; font-family: "Liberation Sans";' textLength='150.66px' lengthAdjust='spacingAndGlyphs'>国際 — 滞在時間ランキング</text>
+<text x='186.76' y='555.64' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='5.59px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='249.62' y='555.64' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='16.78px' lengthAdjust='spacingAndGlyphs'>100</text>
+<text x='312.48' y='555.64' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='16.78px' lengthAdjust='spacingAndGlyphs'>200</text>
+<text x='375.34' y='555.64' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='16.78px' lengthAdjust='spacingAndGlyphs'>300</text>
+<text x='438.20' y='555.64' text-anchor='middle' style='font-size: 8.80px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='16.78px' lengthAdjust='spacingAndGlyphs'>400</text>
+<text x='168.70' y='268.87' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='153.03px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（10月15</text>
+<text x='168.70' y='245.21' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='155.58px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（10月3日</text>
+<text x='168.70' y='221.56' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='154.06px' lengthAdjust='spacingAndGlyphs'>ノーベル平和賞にナビ・ピレイ氏 ICCの裁判官な</text>
+<text x='168.70' y='197.90' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='126.00px' lengthAdjust='spacingAndGlyphs'>ノーベル化学賞に東京理科大学名誉教授</text>
+<text x='168.70' y='174.24' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='163.22px' lengthAdjust='spacingAndGlyphs'>ネパール・中国の国境地帯で土石流 ネパール側の死</text>
+<text x='168.70' y='150.59' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='163.22px' lengthAdjust='spacingAndGlyphs'>超党派議員が来週訪中 中国外務省「正しい軌道への</text>
+<text x='168.70' y='126.93' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='158.12px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（9月2日の</text>
+<text x='168.70' y='103.28' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='153.03px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（11月22</text>
+<text x='168.70' y='79.62' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='158.12px' lengthAdjust='spacingAndGlyphs'>【詳細】ロシア ウクライナに軍事侵攻（9月1日の</text>
+<text x='168.70' y='55.96' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='126.94px' lengthAdjust='spacingAndGlyphs'>2026年ノーベル賞 12日は経済学賞発表</text>
+<text x='168.70' y='532.65' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='115.14px' lengthAdjust='spacingAndGlyphs'>【動画】Pickup NEWS（12月8日）</text>
+<text x='168.70' y='509.00' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='158.44px' lengthAdjust='spacingAndGlyphs'>高市首相 拉致問題解決する決意 キム総書記との対</text>
+<text x='168.70' y='485.34' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='161.25px' lengthAdjust='spacingAndGlyphs'>米国務省“出産ツーリズム”防止専門チーム立ち上げ</text>
+<text x='168.70' y='461.68' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='145.70px' lengthAdjust='spacingAndGlyphs'>コロンビア地震 死者265人に 72時間を前に救</text>
+<text x='168.70' y='438.03' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='163.22px' lengthAdjust='spacingAndGlyphs'>ドイツ 情報機関の権限を大幅に強化する法案を閣議</text>
+<text x='168.70' y='414.37' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='148.70px' lengthAdjust='spacingAndGlyphs'>IEA 石油供給量見通しを下方修正 ホルムズ海峡</text>
+<text x='168.70' y='390.72' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='148.69px' lengthAdjust='spacingAndGlyphs'>中国 国家プロジェクト開発 新型旅客機「C919</text>
+<text x='168.70' y='367.06' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='153.34px' lengthAdjust='spacingAndGlyphs'>欧州で27年ぶり スペインなど皆既日食 フランス</text>
+<text x='168.70' y='343.40' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='153.66px' lengthAdjust='spacingAndGlyphs'>米 トランプ大統領 優位な立場を改めて主張も 先</text>
+<text x='168.70' y='319.75' text-anchor='end' style='font-size: 7.00px;fill: #4D4D4D; font-family: "DejaVu Sans";' textLength='148.56px' lengthAdjust='spacingAndGlyphs'>米物価上昇率3.4％ 伸び率縮小 利上げ観測やや</text>
+<text x='318.08' y='568.23' text-anchor='middle' style='font-size: 11.00px; font-family: "DejaVu Sans";' textLength='74.59px' lengthAdjust='spacingAndGlyphs'>滞在時間(時間)</text>
+<text x='173.63' y='14.23' style='font-size: 12.00px; font-weight: bold; font-family: "DejaVu Sans";' textLength='152.34px' lengthAdjust='spacingAndGlyphs'>国際 — 滞在時間ランキング</text>
 </g>
 </g>
 </svg>
